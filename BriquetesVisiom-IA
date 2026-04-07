@@ -1,0 +1,37 @@
+# BriquetteVision-AI
+
+## Overview
+This project explores the use of Computer Vision and Artificial Intelligence to automatically detect and classify briquettes from images.
+
+The approach aims to improve quality control in industrial environments by making the process faster, more consistent, and less dependent on manual inspection.
+
+## Objectives
+- Detect briquettes using image data  
+- Classify materials automatically  
+- Support industrial quality control processes  
+
+## Technologies
+- Computer Vision  
+- Artificial Intelligence  
+- Image Processing  
+
+## Results
+The proposed solution demonstrates that AI-based image analysis can increase efficiency and reduce human error in industrial workflows.
+
+## Paper
+The full publication is available at:
+
+[Download PDF](PASTE_YOUR_LINK_HERE)
+
+## Authors
+A. S. Silva  
+K. M. Carbas  
+D. C. Sutil  
+R. A. Souza  
+C. M. C. V. Santos  
+G. M. Almeida  
+
+---
+
+Developed at IFES - Serra, Brazil  
+Industrial Automation Research Group (GAIn)
